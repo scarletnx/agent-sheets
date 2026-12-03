@@ -164,57 +164,57 @@
     },
     {
       "path": "01-aogo/portraits/01_normal.png",
-      "bytes": 362364,
-      "sha256": "b9052c348a923309a881169e49e73fa22a6b800f774a5dbe67e6624f32d280d3",
+      "bytes": 366153,
+      "sha256": "f36f36313674d6623dd7968475e841275697aaaf23014b15c350cd9fa5147887",
       "width": 512,
       "height": 512
     },
     {
       "path": "01-aogo/portraits/02_smile.png",
-      "bytes": 373491,
-      "sha256": "c807043f70fea64e6bf8fc37cb6bb2b380a590a3efa890a6202ebc2217e0a273",
+      "bytes": 372300,
+      "sha256": "10c0d2bcbc96a2211efc78c04d008e6c58128f7538575c50b4442e61fcf3132b",
       "width": 512,
       "height": 512
     },
     {
       "path": "01-aogo/portraits/03_wink.png",
-      "bytes": 399308,
-      "sha256": "9820833108c15ce48f0e8dae3132163c1e93b172eab830713d9d44d09a8b1aad",
+      "bytes": 398587,
+      "sha256": "11ce54e83da19db49b81d12127bb951f9f858c52e7e4969bf8a5bf82e100337f",
       "width": 512,
       "height": 512
     },
     {
       "path": "01-aogo/portraits/04_surprised.png",
-      "bytes": 374227,
-      "sha256": "bed870729ba52c35a9b54c83f194263a722107519a0398be6025bc0c7994227a",
+      "bytes": 374990,
+      "sha256": "86a9b23a91d342813d8f762e2f8b1d05b00ee634637745a40dbe3e8ad0b6e5d7",
       "width": 512,
       "height": 512
     },
     {
       "path": "01-aogo/portraits/05_thinking.png",
-      "bytes": 362690,
-      "sha256": "ed9d10dc519636288293b71e2196e0151270b3b5d4f4699f03801819a9157241",
+      "bytes": 378658,
+      "sha256": "ae1819585c0ee7b38d785bc2d67e68e300eefcf31f8a85453a5ba13d0e78f0aa",
       "width": 512,
       "height": 512
     },
     {
       "path": "01-aogo/portraits/06_pout.png",
-      "bytes": 360249,
-      "sha256": "74e00421d87c2c3928a84afe945b257bfbb20d6fb15d0b3ff3d5a9cb8846325a",
+      "bytes": 377165,
+      "sha256": "b138d5be094af48452c07fe3dda265dd263c7c21525fbc5e0802d37892f85044",
       "width": 512,
       "height": 512
     },
     {
       "path": "01-aogo/portraits/07_embarrassed.png",
-      "bytes": 379450,
-      "sha256": "c188abffad85c882aec496c32aeca8a95e4b0af9dd18c554832bba5c95288205",
+      "bytes": 384502,
+      "sha256": "eeb99a5c3af60cda879727ff4e6ff7c6634d1d0e3bb56285929d666afca163d6",
       "width": 512,
       "height": 512
     },
     {
       "path": "01-aogo/portraits/08_laugh.png",
-      "bytes": 379844,
-      "sha256": "131583be7186716898d67369c657677a8c990472e6835daf0a037c5a99c6275b",
+      "bytes": 398140,
+      "sha256": "92a34e6967a6d90f2fde4eb2fe299e3025f53312b1974f82c893edd50931221d",
       "width": 512,
       "height": 512
     }

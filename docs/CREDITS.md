@@ -31,8 +31,8 @@ design, and are not the original artist's work.
 ## The portraits
 
 The portraits (`sheets/*/portraits/`, 8 per sheet) are half-body expression illustrations generated from the same
-designs, apart from the boards, and kept as they were given. Aogo's and Asugo's are the ones DraVee provided on
-2026-12-02; Afugo's, Gena's and Xuji's were redrawn by Asuto (OA62) on 2026-12-02, after the first set's measured
+designs, apart from the boards, and kept as they were given. Asugo's are the ones DraVee provided on 2026-12-02;
+Aogo's, Afugo's, Gena's and Xuji's were redrawn by Asuto (OA62) on 2026-12-02 and 03, after the first set's measured
 defects (Afugo's and Xuji's enlarged from about 170 pixels, hair cut straight at the sides, Afugo's clip misread).
 Like the boards, they are not the original artist's work.
 
