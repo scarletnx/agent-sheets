@@ -164,57 +164,57 @@
     },
     {
       "path": "02-afugo/portraits/01_normal.png",
-      "bytes": 254578,
-      "sha256": "28a041200e18bd015dd56bccbc991eb54dea6c3935a8cfd9d70010bc9c1a9adf",
+      "bytes": 337560,
+      "sha256": "6e4c65487ccb41c004c1faa6c0e25e873bc8ea7b8007f4a843f74bb34ce95c53",
       "width": 512,
       "height": 512
     },
     {
       "path": "02-afugo/portraits/02_smile.png",
-      "bytes": 247239,
-      "sha256": "850b072f6c4b880d8bc9579e4034062eb6193ee2cf67a9362ff06a9f29aa80ac",
+      "bytes": 345711,
+      "sha256": "8db1bc7876e83d25d0293de2559c00050a12a47828733f74e90be7f66f3e226f",
       "width": 512,
       "height": 512
     },
     {
       "path": "02-afugo/portraits/03_wink.png",
-      "bytes": 247638,
-      "sha256": "df29036bd663f8065fa36845c55bf12c4925c735e846750dca9e393e6963235c",
+      "bytes": 346088,
+      "sha256": "9c0fac16474edd30a4bbadcd3c6d77ad9315f20c6b8b013ab02f114d2533cc21",
       "width": 512,
       "height": 512
     },
     {
       "path": "02-afugo/portraits/04_surprised.png",
-      "bytes": 245814,
-      "sha256": "d7340dc038b638eaad9712343a31ac2044a15c0197a219e2df1731258db2dab2",
+      "bytes": 352269,
+      "sha256": "d0071fb16a70de75b118f312cfd499b79108d938d4fd4431bedcbec4764efbb6",
       "width": 512,
       "height": 512
     },
     {
       "path": "02-afugo/portraits/05_thinking.png",
-      "bytes": 262689,
-      "sha256": "173915c34906dad107cbf8e48f2a5ee6a9454a4169dcccad81e2a2ef72c38948",
+      "bytes": 355714,
+      "sha256": "c3a46d4a57c92f6bf6c79e77ba5cd6a9e2eb83c22e6c10cb66fa217d86ca92f7",
       "width": 512,
       "height": 512
     },
     {
       "path": "02-afugo/portraits/06_pout.png",
-      "bytes": 251085,
-      "sha256": "2dc04f02e5d358e039c5082b1586d2a90f0306911a52994bb65cbd465ff2b8ac",
+      "bytes": 349260,
+      "sha256": "a668a1375d4948bbf7c27d0709bce04a4bbd15b79ff9c812dc80b828c9863390",
       "width": 512,
       "height": 512
     },
     {
       "path": "02-afugo/portraits/07_embarrassed.png",
-      "bytes": 252991,
-      "sha256": "36abdd9744fb2ad59fa979641ccca7199e2a4facde7b783208996b453b087813",
+      "bytes": 342916,
+      "sha256": "3e57337be27f82da805da7574ab3640507ed5b1ef166bcbc9add46b982af148d",
       "width": 512,
       "height": 512
     },
     {
       "path": "02-afugo/portraits/08_laugh.png",
-      "bytes": 254388,
-      "sha256": "c475423498d35934f86b276e89f660e416e3d7b0ab50bcdbc9e73ce67c06544a",
+      "bytes": 342484,
+      "sha256": "b04cdd72239bbb83a4e70aff54b23ef58b4565ae172a1cc3f3ff19d19dac7333",
       "width": 512,
       "height": 512
     }

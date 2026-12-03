@@ -164,57 +164,57 @@
     },
     {
       "path": "05-xuji/portraits/01_normal.png",
-      "bytes": 300482,
-      "sha256": "882c2d6432590de59f0d73c310b4afd98032668bf8bd65aeddea1e3916a16b1b",
+      "bytes": 391090,
+      "sha256": "2208883eeddabd15a5a0f12f99e7edc9936d521fde038c46f9466279c85073d9",
       "width": 512,
       "height": 512
     },
     {
       "path": "05-xuji/portraits/02_smile.png",
-      "bytes": 293304,
-      "sha256": "20dae4d9b9cdae514e2664aedf2831fc4e0d888121433b877a01feb8a985d980",
+      "bytes": 398073,
+      "sha256": "8561070ba449e4a41422c567e341c833472f7714f7f744d2d018710d6aa57a67",
       "width": 512,
       "height": 512
     },
     {
       "path": "05-xuji/portraits/03_wink.png",
-      "bytes": 297090,
-      "sha256": "64ff2dc28b9b8d5b3ea14c41812e6476ca230c4235c96c1816d5c922c1d6e4f6",
+      "bytes": 397265,
+      "sha256": "ed4fb274b387964336af5503dcbfde76efd301ff264abd6d99f58999b87e3379",
       "width": 512,
       "height": 512
     },
     {
       "path": "05-xuji/portraits/04_laugh.png",
-      "bytes": 309123,
-      "sha256": "1dbc420c696491354aaae72a73089f5e876aa650664a703826bd68409eba5a95",
+      "bytes": 383631,
+      "sha256": "c578aed1dfe81a555b84c6f59f7e6bef17b730c979a73be0a4ac8a5819aae9fb",
       "width": 512,
       "height": 512
     },
     {
       "path": "05-xuji/portraits/05_surprised.png",
-      "bytes": 302471,
-      "sha256": "b853ebd073f34a29be5e70ba5a5aa384f7e5be4f1bb20a9f9d9f1b58a53f2563",
+      "bytes": 405806,
+      "sha256": "559b07fd9ff2715bf18cb44945899e05e724b7f253dfa61ebeb9cf54e88578f5",
       "width": 512,
       "height": 512
     },
     {
       "path": "05-xuji/portraits/06_thinking.png",
-      "bytes": 291394,
-      "sha256": "ff780340f6d5b67c677869e31b7991a3806f07648ace776b131ddcad13979983",
+      "bytes": 395682,
+      "sha256": "75a223753387da725e2dbebf41207143806092fb13e3d8919889c2f27f9d312d",
       "width": 512,
       "height": 512
     },
     {
       "path": "05-xuji/portraits/07_annoyed.png",
-      "bytes": 293716,
-      "sha256": "3638b9c3155569fddc3258f20ce4f898293a8fcd1cc66030f40b639427db849d",
+      "bytes": 378349,
+      "sha256": "eda2c41a2fd9007712b4f3f53b27d3222fd41d0fcbbb0d4342f0403f2c5a60a5",
       "width": 512,
       "height": 512
     },
     {
       "path": "05-xuji/portraits/08_teasing.png",
-      "bytes": 307920,
-      "sha256": "f8099b6c910ffa0fba22efdaf1a7a883f1f9c91af6e54a1aca32031e1606a313",
+      "bytes": 401760,
+      "sha256": "430ba1c652dcdc71546c33d992faf69187ad16a38fef566a3d16d08a4975ba35",
       "width": 512,
       "height": 512
     }

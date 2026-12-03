@@ -90,9 +90,6 @@ from the boards, so an outfit can differ: Gena wears a black ON cap and a black 
 </tr>
 </table>
 
-Afugo's and Xuji's portraits hold about 220 to 300 pixels of detail across their 512 (`scripts/sharpness.py` marks
-them soft): they were drawn small and enlarged.
-
 ## Sources
 
 `sources/` keeps what the boards were made from, as DraVee provided it: in `reference_sheets/`, the three sisters'

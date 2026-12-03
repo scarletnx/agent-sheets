@@ -164,57 +164,57 @@
     },
     {
       "path": "04-gena/portraits/01_normal.png",
-      "bytes": 262035,
-      "sha256": "b0c98ee632615fa5f99b8f2b45f7b3b4c14c8d1b83663ecc1c885c408c597612",
+      "bytes": 343422,
+      "sha256": "6ba3161c7ec6c74899cd2ce7d9023ff9a2b38ac70bb9c44c83cbd62c2cbff99d",
       "width": 512,
       "height": 512
     },
     {
       "path": "04-gena/portraits/02_smile.png",
-      "bytes": 264469,
-      "sha256": "e36939819407358efc6327e905c684afa32e7ccf5ef58897aca65f8febb0b098",
+      "bytes": 345900,
+      "sha256": "93aa8b025de1af3667197baa1473a0464652cacf6d708eecd0b143c8a1b0013f",
       "width": 512,
       "height": 512
     },
     {
       "path": "04-gena/portraits/03_wink.png",
-      "bytes": 262279,
-      "sha256": "2abaad4a72ecfe52d9662d8575c6ea4c0d5259d8446bffe791f32d437e93071e",
+      "bytes": 343834,
+      "sha256": "03e026cd4c6a8c3ff2afff7681995423094177e96bfb4b09db56deb99c9f583d",
       "width": 512,
       "height": 512
     },
     {
       "path": "04-gena/portraits/04_laugh.png",
-      "bytes": 265237,
-      "sha256": "3a5260c998cbd0d2b09209d692327dc25024097a5cf14dad356b24dd29541c90",
+      "bytes": 357608,
+      "sha256": "ba1f7076043ca9500b0dae53a26fb51c27f1081a47e3612bd4bd54b0e8eaf340",
       "width": 512,
       "height": 512
     },
     {
       "path": "04-gena/portraits/05_surprised.png",
-      "bytes": 263192,
-      "sha256": "6bc70c9ea4f580cc9410ded2373f35fcb263cb2ea634a411291dc9ea4214bb32",
+      "bytes": 345087,
+      "sha256": "fd71d06675835225ff7aafc39ef4ccb7fd5b3f3399d47ca57e5a6a0db8513969",
       "width": 512,
       "height": 512
     },
     {
       "path": "04-gena/portraits/06_thinking.png",
-      "bytes": 265385,
-      "sha256": "ae6005dfefa15fe465d0b3cda18e565bd02bea45c1f58d0e882a4e6996fb27e5",
+      "bytes": 327196,
+      "sha256": "c733e096e73302b50d6b3d7cf26e3c928289684c9779f4ad6ae7103de264bc3a",
       "width": 512,
       "height": 512
     },
     {
       "path": "04-gena/portraits/07_pout.png",
-      "bytes": 268687,
-      "sha256": "f803e9af7c8ed21a99b32f6ac142e0465f67cee461f442abbcab4993ebd183a9",
+      "bytes": 350188,
+      "sha256": "3fb6d18a4ebfe4e029213ad70565a46e6c250c16e2e8c70ef44dbf2dae214e0e",
       "width": 512,
       "height": 512
     },
     {
       "path": "04-gena/portraits/08_sleepy.png",
-      "bytes": 260528,
-      "sha256": "45380f83fa37be244ee9c6ec3b624b033da34f2588ad98d7c3352294b98c7f87",
+      "bytes": 343405,
+      "sha256": "c4de1f315cea2bf5427f1977888f6c2c239918ca0b45c3fc78bb473a3270a2a7",
       "width": 512,
       "height": 512
     }
