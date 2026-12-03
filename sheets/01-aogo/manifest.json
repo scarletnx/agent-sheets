@@ -1,0 +1,166 @@
+{
+  "sheet": "01-aogo",
+  "files": [
+    {
+      "path": "01-aogo/board.png",
+      "bytes": 2173949,
+      "sha256": "4c2b4f541d1d3d4e2c3ba5e46f838ab0173e2b5c5f6e26c0519381bf08d03f64",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "01-aogo/turnarounds/back.png",
+      "bytes": 219453,
+      "sha256": "0aa18f6832792ed4c551c7a52b01a37c4945d5f1c371b269146bd2b78ba4ad9e",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "01-aogo/turnarounds/front.png",
+      "bytes": 289244,
+      "sha256": "e4897222f4a7d62c7221583b550c533b8f20b170c40a7a1bfb9a9f3439a723ac",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "01-aogo/turnarounds/side.png",
+      "bytes": 226779,
+      "sha256": "afce940817885c5013d9fece497120dadcc786e1bb2d4c5a32cbbd241bb9932a",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "01-aogo/expressions/confident.png",
+      "bytes": 58883,
+      "sha256": "86434a2894c5df9407d9e061df1ef8473f4b62197779541e8901097439f385d7",
+      "width": 175,
+      "height": 182
+    },
+    {
+      "path": "01-aogo/expressions/embarrassed.png",
+      "bytes": 58125,
+      "sha256": "d8908e530a3328d7fe93a0ea823e967b1699136d82ce42a2bd6964cfa6d67bac",
+      "width": 175,
+      "height": 182
+    },
+    {
+      "path": "01-aogo/expressions/laugh.png",
+      "bytes": 59122,
+      "sha256": "cd20c55324bb89a711d91ddb230f4a4d3106241b3ecad55a3f541ca2ad75bc8c",
+      "width": 176,
+      "height": 182
+    },
+    {
+      "path": "01-aogo/expressions/normal.png",
+      "bytes": 62837,
+      "sha256": "df5d0426d40ed6896a96d6fc0b9e0e9bd42a20e09c6c069ebf07b946e176fe4e",
+      "width": 176,
+      "height": 181
+    },
+    {
+      "path": "01-aogo/expressions/reading.png",
+      "bytes": 62302,
+      "sha256": "eaff617d4cf036de3691368ae0b63f32e0325ca2ec67a97599f1f67b1a0f2938",
+      "width": 176,
+      "height": 182
+    },
+    {
+      "path": "01-aogo/expressions/smile.png",
+      "bytes": 55630,
+      "sha256": "ed13730fb4b6a5e66bbad1d2ec1fcab22b15fadf79397edcac1fb203a61a1371",
+      "width": 175,
+      "height": 181
+    },
+    {
+      "path": "01-aogo/expressions/surprised.png",
+      "bytes": 55592,
+      "sha256": "21233a46d5a6a4500347e69ab839084fdb5642ce04d05660156cfdb4a8e51a0e",
+      "width": 176,
+      "height": 181
+    },
+    {
+      "path": "01-aogo/expressions/thinking.png",
+      "bytes": 54788,
+      "sha256": "f5d373ebb2d83083be7c5a3e276e6ce4ef3636aa2468b57bb6d6689bd13418a0",
+      "width": 175,
+      "height": 181
+    },
+    {
+      "path": "01-aogo/garments/blouse.png",
+      "bytes": 36280,
+      "sha256": "b4e3dd1407ac6982b135fe2d48d35bb453159547a802e686255207cb0e34abe9",
+      "width": 152,
+      "height": 161
+    },
+    {
+      "path": "01-aogo/garments/capelet.png",
+      "bytes": 39932,
+      "sha256": "a048ac500f04c8c0151ac1181c2f71ad853133f1c4de38f9248be83f82b8d1b2",
+      "width": 164,
+      "height": 163
+    },
+    {
+      "path": "01-aogo/garments/corset.png",
+      "bytes": 33025,
+      "sha256": "861a0753819d9e302317ead06d85699e779794767ee9c894612c9f437916f262",
+      "width": 164,
+      "height": 161
+    },
+    {
+      "path": "01-aogo/garments/dress_skirt.png",
+      "bytes": 39092,
+      "sha256": "6461acaa3ca951406e831c42b19d478a4ce16e59d296f9620d486e09015a9336",
+      "width": 152,
+      "height": 163
+    },
+    {
+      "path": "01-aogo/props/bag.png",
+      "bytes": 31334,
+      "sha256": "8c7674374b431f13a4728506f33d2d581676ac24cb107656e5f038615546b62c",
+      "width": 161,
+      "height": 163
+    },
+    {
+      "path": "01-aogo/props/bookmark.png",
+      "bytes": 24192,
+      "sha256": "a840f3929ac3ac1e5b350d157d59b483608491116f6d84cc384cd54a3693c28c",
+      "width": 117,
+      "height": 154
+    },
+    {
+      "path": "01-aogo/props/glasses.png",
+      "bytes": 18084,
+      "sha256": "0caf0fcea028ce264e2b595179235fd1bd70bef8bf2170ef45559dd39a029908",
+      "width": 121,
+      "height": 154
+    },
+    {
+      "path": "01-aogo/props/notebook.png",
+      "bytes": 25911,
+      "sha256": "19c541c0b2227580a13b558e4c75995b49c5531c105e0eaf4d6d81dcaa1bf90f",
+      "width": 119,
+      "height": 154
+    },
+    {
+      "path": "01-aogo/props/pen.png",
+      "bytes": 17961,
+      "sha256": "438630abc65ca71baa581044151810214809291d0cf78b9a9ddd1bc37abadf61",
+      "width": 120,
+      "height": 154
+    },
+    {
+      "path": "01-aogo/props/pocket_watch.png",
+      "bytes": 39172,
+      "sha256": "4397b83ec9b1f0ac97c9827b3f9c2a39081f17d587d475dd2c5b19a2bf716c3f",
+      "width": 154,
+      "height": 163
+    },
+    {
+      "path": "01-aogo/props/teacup.png",
+      "bytes": 30759,
+      "sha256": "3e4e07292b4f6423e3a1dca743bc4fd7e710a1f027cd257373d906b81222441d",
+      "width": 154,
+      "height": 163
+    }
+  ]
+}

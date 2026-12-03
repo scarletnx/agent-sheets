@@ -1,0 +1,9 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every image as its manifest says, and damage caught
+        run: sh tests/test_sheets.sh

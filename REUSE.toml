@@ -1,0 +1,17 @@
+# The licence of every file, in REUSE's format (reuse.software).
+version = 1
+
+# The art: the sheets of DraVee's agents, from Kedr's drawings, in the layout of lmy414's ai-chan-sheets.
+[[annotations]]
+path = ["sheets/**", "docs/previews/**"]
+SPDX-FileCopyrightText = [
+    "Kedr (Kedr_bit on X): the characters' designs",
+    "lmy414 (github.com/lmy414/ai-chan-sheets): the sheet layout",
+    "2026 the agent-sheets contributors",
+]
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
+
+[[annotations]]
+path = ["REUSE.toml", ".gitignore", ".github/**"]
+SPDX-FileCopyrightText = "2026 the agent-sheets contributors"
+SPDX-License-Identifier = "GPL-3.0-or-later"

@@ -1,0 +1,166 @@
+{
+  "sheet": "03-asugo",
+  "files": [
+    {
+      "path": "03-asugo/board.png",
+      "bytes": 2181947,
+      "sha256": "152000df17c30310ec2f627d7f02350098738ebb872733b80eee52ff2fad9484",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "03-asugo/turnarounds/back.png",
+      "bytes": 228356,
+      "sha256": "34133fb188082d7d62a9cd168091a036503e83c1160bb8d8b3ed0ebe3eed5363",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "03-asugo/turnarounds/front.png",
+      "bytes": 266995,
+      "sha256": "cb411ec91984ab72e5a778a1a359722f45124b66d61a517ae86b2a2e731646f9",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "03-asugo/turnarounds/side.png",
+      "bytes": 226962,
+      "sha256": "cdf4389a399b2c59e2d52ee7b8eeee9d070da3770cc715031d7bd71e4b8faf75",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "03-asugo/expressions/embarrassed.png",
+      "bytes": 57597,
+      "sha256": "b8ea0f328ec7f1e9a6c79ad0a3c614524218331b10c6c054e7f0600e5db79baf",
+      "width": 175,
+      "height": 182
+    },
+    {
+      "path": "03-asugo/expressions/excited.png",
+      "bytes": 68158,
+      "sha256": "90d5c3fb24cfdb0a67e0a71b457e7f6c2874c269ec96c647b1e909dfad522777",
+      "width": 176,
+      "height": 182
+    },
+    {
+      "path": "03-asugo/expressions/laugh.png",
+      "bytes": 59077,
+      "sha256": "b578409c55491d1560a2ecea1818976ce93dc39bdad05f6a6b3825c58db42754",
+      "width": 176,
+      "height": 182
+    },
+    {
+      "path": "03-asugo/expressions/normal.png",
+      "bytes": 65966,
+      "sha256": "b660560de1bdddeba079486b03ea3c0465054e1aa65e25ffd26968340df98072",
+      "width": 176,
+      "height": 181
+    },
+    {
+      "path": "03-asugo/expressions/smile.png",
+      "bytes": 59538,
+      "sha256": "8cca7f02c79ab298f60714c55cb4ebff1af75077b713562071f5dad730562cfa",
+      "width": 175,
+      "height": 181
+    },
+    {
+      "path": "03-asugo/expressions/surprised.png",
+      "bytes": 58267,
+      "sha256": "57b74e41ba02dffc60e7577bc26cca45d9912ec01eaa86aab9aa6ec192fe8ef1",
+      "width": 176,
+      "height": 181
+    },
+    {
+      "path": "03-asugo/expressions/thinking.png",
+      "bytes": 56284,
+      "sha256": "c288b7c6f9b995e96d8ae368986d5311dae2649289e145526adc7bd26b6299dd",
+      "width": 175,
+      "height": 181
+    },
+    {
+      "path": "03-asugo/expressions/wink.png",
+      "bytes": 60585,
+      "sha256": "18b8e5a2cb66ba00a97d59c1b1c8a3a4d63032c8fe3308ab0782e44b45106a45",
+      "width": 175,
+      "height": 182
+    },
+    {
+      "path": "03-asugo/garments/blouse.png",
+      "bytes": 31226,
+      "sha256": "0425fa4adf7031412ddd94084f79a6ec7d8379b151fe0d607d5efe5097faab4b",
+      "width": 152,
+      "height": 161
+    },
+    {
+      "path": "03-asugo/garments/coat.png",
+      "bytes": 27993,
+      "sha256": "6d12b2cd8600db9c4f0e48a5773a0e796c788cb63151c972aa5950742f2844b3",
+      "width": 164,
+      "height": 163
+    },
+    {
+      "path": "03-asugo/garments/corset.png",
+      "bytes": 43650,
+      "sha256": "ed54f03fe83676f1c6bfc577654434eaaf45a8717b98e556b95d6ac2e4e99952",
+      "width": 164,
+      "height": 161
+    },
+    {
+      "path": "03-asugo/garments/dress_skirt.png",
+      "bytes": 37778,
+      "sha256": "76a7d701d1f2c2073ca3b19200cad9d818930c453324bc3d21bf7098a4a61371",
+      "width": 152,
+      "height": 163
+    },
+    {
+      "path": "03-asugo/props/camera.png",
+      "bytes": 22709,
+      "sha256": "8e58b61b126d3ae28356a47794299476cdce0c8d6916203331adea7f8f27ceb0",
+      "width": 119,
+      "height": 154
+    },
+    {
+      "path": "03-asugo/props/chrysanthemum_motif.png",
+      "bytes": 29910,
+      "sha256": "de0a73264ecc5e868dd796c6a2dfddb47bb5a7a0e08a7ce55450bf1e68918c8f",
+      "width": 161,
+      "height": 163
+    },
+    {
+      "path": "03-asugo/props/hairclip_as.png",
+      "bytes": 32952,
+      "sha256": "a7b16e331fcbc4e649faea5b590d040aca734f772ee3cbdc8441d14454b7781f",
+      "width": 154,
+      "height": 163
+    },
+    {
+      "path": "03-asugo/props/headphones.png",
+      "bytes": 26708,
+      "sha256": "edf81454fdaef713e8290160400415d602e7a21dc4104aa31a502430076b15f5",
+      "width": 121,
+      "height": 154
+    },
+    {
+      "path": "03-asugo/props/key_charm.png",
+      "bytes": 20687,
+      "sha256": "f1983e58310c747423c1ddb908a2d0c26231f3097153e61d4f23b55b301ada13",
+      "width": 117,
+      "height": 154
+    },
+    {
+      "path": "03-asugo/props/phone.png",
+      "bytes": 22180,
+      "sha256": "2497b68fbf5f69ca23720ade2c79f45afbeb6ee6e5a285c037477d50162643d2",
+      "width": 120,
+      "height": 154
+    },
+    {
+      "path": "03-asugo/props/tumbler.png",
+      "bytes": 29190,
+      "sha256": "0f600ba057bde71777d47f19244190cbbcbbb81d5393541a0e46ce728c5950cb",
+      "width": 154,
+      "height": 163
+    }
+  ]
+}

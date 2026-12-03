@@ -1,0 +1,166 @@
+{
+  "sheet": "04-gena",
+  "files": [
+    {
+      "path": "04-gena/board.png",
+      "bytes": 2481995,
+      "sha256": "6082a017b00b476c42b5ea711bbf49a99db94e9fd8c4d807b13443c0e9f980fb",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "04-gena/turnarounds/back.png",
+      "bytes": 277318,
+      "sha256": "cce8951b01a2a6d13967ffe55cf7020aa9e5fe5aab53c3c393067941d9506c8d",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "04-gena/turnarounds/front.png",
+      "bytes": 325850,
+      "sha256": "330f7c1fff7a61e7f9072bcfdef0d257139b01f1ca0fd163e60a88ac50a3d25e",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "04-gena/turnarounds/side.png",
+      "bytes": 286015,
+      "sha256": "4714f02f819700d6db357ae53b5d4dbeadbf845b83663b34850687476a3c0c15",
+      "width": 245,
+      "height": 759
+    },
+    {
+      "path": "04-gena/expressions/laugh.png",
+      "bytes": 62266,
+      "sha256": "c773c6d9e09878e45b1ae7b1683d54d4f7a182968cb2633ed74a42b0b11e72d0",
+      "width": 176,
+      "height": 181
+    },
+    {
+      "path": "04-gena/expressions/neutral.png",
+      "bytes": 67079,
+      "sha256": "6baed0348bd07a0cc1d58456ca0d761e0e85b68632aba14f84338b94972f3d9e",
+      "width": 176,
+      "height": 181
+    },
+    {
+      "path": "04-gena/expressions/pout.png",
+      "bytes": 61320,
+      "sha256": "8101449845656d0e0ad610217451697c625486bd57698420760c3e7707a92b48",
+      "width": 175,
+      "height": 182
+    },
+    {
+      "path": "04-gena/expressions/sleepy.png",
+      "bytes": 62833,
+      "sha256": "193c54497f9fe17672ffec064390a000a35b72ed24c7c356f335fa79907d655c",
+      "width": 176,
+      "height": 182
+    },
+    {
+      "path": "04-gena/expressions/smile.png",
+      "bytes": 61679,
+      "sha256": "cffa90642c67c59de039c5157531e221217319c7df2a86f03b1cae750d43a84d",
+      "width": 175,
+      "height": 181
+    },
+    {
+      "path": "04-gena/expressions/surprised.png",
+      "bytes": 66497,
+      "sha256": "a82571761659ee6bd8b13fa6f6df344605166d836625fd96078bd02c484d226e",
+      "width": 176,
+      "height": 182
+    },
+    {
+      "path": "04-gena/expressions/thinking.png",
+      "bytes": 62108,
+      "sha256": "931a8fd6332ea2ccaa09b9fc603b4c7b5c41f008aa1df9c74c1e8af4b84bccc2",
+      "width": 175,
+      "height": 182
+    },
+    {
+      "path": "04-gena/expressions/wink.png",
+      "bytes": 60073,
+      "sha256": "517c86e414f518149805101f9e227f01a764591e6255fe6f0b307082a718e45f",
+      "width": 175,
+      "height": 181
+    },
+    {
+      "path": "04-gena/garments/jacket.png",
+      "bytes": 37993,
+      "sha256": "930c1b1c12cd895ce17b34cecab812aac616e27de09f596175685de8d13e7a16",
+      "width": 164,
+      "height": 161
+    },
+    {
+      "path": "04-gena/garments/shorts.png",
+      "bytes": 45006,
+      "sha256": "1ffa8b2efe366159043b8762cb2fcb066cbf77d1b64a8d060b715d2a6f19626a",
+      "width": 152,
+      "height": 163
+    },
+    {
+      "path": "04-gena/garments/socks.png",
+      "bytes": 44022,
+      "sha256": "e8212af209a70caabb42813f7fc5388646c196df2c3b502911b8cad61048e4f6",
+      "width": 164,
+      "height": 163
+    },
+    {
+      "path": "04-gena/garments/top.png",
+      "bytes": 43071,
+      "sha256": "47e81be298d38b6d61a2d9e22d40c040680abc6dd1f23657af17bf3ffa6b0aa8",
+      "width": 152,
+      "height": 161
+    },
+    {
+      "path": "04-gena/props/cat_ears.png",
+      "bytes": 31531,
+      "sha256": "88c225aebebffb0866bddd1918b700c27d9a613391506650ef7e255a0ab9fb36",
+      "width": 119,
+      "height": 154
+    },
+    {
+      "path": "04-gena/props/choker.png",
+      "bytes": 24146,
+      "sha256": "0aaa3687e38c40b9806c1490df4f0abb5af8df7d3d0e9c22bb2e07d4ea046fdd",
+      "width": 117,
+      "height": 154
+    },
+    {
+      "path": "04-gena/props/gemini_cube.png",
+      "bytes": 30531,
+      "sha256": "e4bd162c3e01f0bb69374cfb2fe31de2806068240e14a097f42be8ba3ae9cd9b",
+      "width": 161,
+      "height": 163
+    },
+    {
+      "path": "04-gena/props/hairpin_star.png",
+      "bytes": 26455,
+      "sha256": "98fefa424809974db5131d953f4c0c786fd324c544f626012014b3823bc009f1",
+      "width": 120,
+      "height": 154
+    },
+    {
+      "path": "04-gena/props/id_card.png",
+      "bytes": 32410,
+      "sha256": "bbfa2567e9ec94bae3d5d98f749b0792ef0977d007dbce92950508501f045c56",
+      "width": 154,
+      "height": 163
+    },
+    {
+      "path": "04-gena/props/utility_pouch.png",
+      "bytes": 36106,
+      "sha256": "434c7f814d9c30f9430a0120fdf5d7c13bb9a641b95c0f239677a9caaa2869ee",
+      "width": 154,
+      "height": 163
+    },
+    {
+      "path": "04-gena/props/visor_on_off.png",
+      "bytes": 19683,
+      "sha256": "e2ef6b72ba8873d5670095db44b10e2fb15b1c3593e38877573c724ff5520f5b",
+      "width": 121,
+      "height": 154
+    }
+  ]
+}
