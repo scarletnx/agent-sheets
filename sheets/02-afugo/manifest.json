@@ -3,164 +3,220 @@
   "files": [
     {
       "path": "02-afugo/board.png",
-      "bytes": 2435089,
-      "sha256": "725778d0c6dca714c810ae402dd61863935c413567c149a20de2102e198477e9",
+      "bytes": 2481995,
+      "sha256": "6082a017b00b476c42b5ea711bbf49a99db94e9fd8c4d807b13443c0e9f980fb",
       "width": 1672,
       "height": 941
     },
     {
       "path": "02-afugo/turnarounds/back.png",
-      "bytes": 268140,
-      "sha256": "08bb4ce9f149f6bcb47090c365ecd6f206fccdd1dbe20b8b9e974ca181a5d8af",
-      "width": 245,
-      "height": 759
+      "bytes": 265557,
+      "sha256": "35f7434952d6af65b448166630682455c96016ab64a57723c67dae987ffae1ba",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "02-afugo/turnarounds/front.png",
-      "bytes": 315375,
-      "sha256": "84f2b81703960ee265ed58b55cbe7bcc8d5eb487f4cc0609c07596ce1aad4d8b",
-      "width": 245,
-      "height": 759
+      "bytes": 323750,
+      "sha256": "210ddac7816a1b1e843c02bc5f7c6043a87f3eed6abeead8212d3853f1c2c2be",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "02-afugo/turnarounds/side.png",
-      "bytes": 268867,
-      "sha256": "5de7162375236635a1492b27c6dda2e5e758eb3f29e8c91664f9298735ab2578",
-      "width": 245,
-      "height": 759
+      "bytes": 260563,
+      "sha256": "27ea3377daf59116b61e9463cae8daaf20bc4eecf7ab1484b4f8f0da7903ccbc",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "02-afugo/expressions/embarrassed.png",
-      "bytes": 63494,
-      "sha256": "0db47dd071c299fa84d2cffe0220c06e355fc8e4f8d368109f4290fc2b9913e6",
-      "width": 175,
-      "height": 182
+      "bytes": 68694,
+      "sha256": "0c50ab715db8c395172081dce5f3bcbe3ee211a0c4244a2c177d7ab61d7365cc",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/expressions/laugh.png",
-      "bytes": 63757,
-      "sha256": "b268121840ec0b6e1bfbe1064102fd55d91d3fa5619409289237997674c5373c",
-      "width": 176,
-      "height": 182
+      "bytes": 71236,
+      "sha256": "3494a80999abe6a3c73a05c2756f276783a6e0346e31355c5971d46f1c3d43a7",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/expressions/normal.png",
-      "bytes": 68162,
-      "sha256": "da39a5aea0133e6639e8c23d1708ce2a7591755eb642381c30b7c1528963bf6d",
-      "width": 176,
-      "height": 181
+      "bytes": 69521,
+      "sha256": "ec688dc0a9fcfebfbb046cb5ae3e3e5db9fc874ca295581923c7396f30c61c98",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/expressions/pout.png",
-      "bytes": 68770,
-      "sha256": "693f1af29d7f7f01225a462c9248f35d114b8e0c5e0d8cd29f57818b26eba5c4",
-      "width": 176,
-      "height": 182
+      "bytes": 68337,
+      "sha256": "6679b21e5fc1373fa7fdcbec2e2b731044cd63a9040d2c62ef5d3fdfdf99c16e",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/expressions/smile.png",
-      "bytes": 60022,
-      "sha256": "918967b5cf7f198d2baf80e05eca4071be9d9a326b27d77d15dbf994938579df",
-      "width": 175,
-      "height": 181
+      "bytes": 69008,
+      "sha256": "51b6d1bc5879789b9649ee85a8b58af656941a69d06fdb166f1ce35fd4452a3f",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/expressions/surprised.png",
-      "bytes": 62293,
-      "sha256": "edc6ff06abbb56b83e8b02e013e570c7900647e62ce85570e3d7c9195d786393",
-      "width": 176,
-      "height": 181
+      "bytes": 71516,
+      "sha256": "6cc6c8f3e5b999bc4542af91698401b2fc187bc7892cdc118d9da81734c59ce5",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/expressions/thinking.png",
-      "bytes": 60033,
-      "sha256": "1eac4d3cf3f2014bdcc53f7a9011b1dc897d9ba5c5e6b3526437aebf1df91424",
-      "width": 175,
-      "height": 181
+      "bytes": 69347,
+      "sha256": "8d53c48428317ca86aee11d6fce19fbf6bd8dd1c5ed6fd35f434f224b9fdab6a",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/expressions/tired.png",
-      "bytes": 61513,
-      "sha256": "2cd4159ef26a74de17a29e6919bfdec8248c6e064e1ebe51e20f71b208f8f9de",
-      "width": 175,
-      "height": 182
+      "bytes": 67957,
+      "sha256": "2448667e02f4f5d0c27fa9021034d3df18afa4e4bf0102a2ea112a6dd02fe5bb",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/garments/blouse.png",
-      "bytes": 40545,
-      "sha256": "a97025fd7658cda400dda7e4034eb104ce62b9563593e0611ce5ed8d632a27c3",
-      "width": 152,
-      "height": 161
+      "bytes": 41427,
+      "sha256": "806f62711fe84d4983d391862657178a127513d8ac13dbf1d1d66b363c6d42ad",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/garments/coat.png",
-      "bytes": 41508,
-      "sha256": "39e0099a98fd19320604be20bcaa61d08b49ee61c8a25aa0da2da0af7cd52fb8",
-      "width": 164,
-      "height": 163
+      "bytes": 42057,
+      "sha256": "a31b8e9c1fdd380eb33932d5a5067b49b7627c7a867992315a168fbad8744caa",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/garments/corset.png",
-      "bytes": 37374,
-      "sha256": "c49be7536892a7c9b96a4238d86e7a86ca09c7249a3c382ad72027e6ade325dc",
-      "width": 164,
-      "height": 161
+      "bytes": 33189,
+      "sha256": "3174b3acdd96c62e49d4afda48c2cc3b630286216d00d4bd8fbec7e99fc0457b",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/garments/dress_skirt.png",
-      "bytes": 41389,
-      "sha256": "de414c7d93f7eaeef247de76dc08def2c9fb8e8d47cdfd5d305e23f1311e7c47",
-      "width": 152,
-      "height": 163
+      "bytes": 45060,
+      "sha256": "a20c59a98e238357377716655886f7f14078603cdd26121e98802494ea3d5696",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/props/book.png",
-      "bytes": 22476,
-      "sha256": "f40fc1c64efb47bbdf408d8eb53fbe27b99d51dd849d5bc91db262dbf14224d6",
-      "width": 120,
-      "height": 154
+      "bytes": 23412,
+      "sha256": "b83deaa1704824a35dde28c243241e6824c8d05ea075e86f178e6cec0c91e917",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/props/bookmark.png",
-      "bytes": 30953,
-      "sha256": "db1af8ead4cf12048b0937e41f8ef2f8466ce703b74bd741d232057ef94084ad",
-      "width": 154,
-      "height": 163
+      "bytes": 29830,
+      "sha256": "074fb818c09264fc1fb77f3a6d95a3b907bbd3aa8013c80aa06bf98591f38500",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/props/glasses.png",
-      "bytes": 29880,
-      "sha256": "058450eef18bbdd13aabade2ee968e80b78c34b7819e395ab5f585fe732219f4",
-      "width": 121,
-      "height": 154
+      "bytes": 15564,
+      "sha256": "f1cedd86da969ac784ee4e49b13a8b8d5ab62040f216e858264f373c3da43a7b",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/props/hairclip_af.png",
-      "bytes": 38462,
-      "sha256": "080cdbdfd1334d52bc08aa2ae04f19162efab1252a252663cdd9f1a768aadffe",
-      "width": 161,
-      "height": 163
+      "bytes": 23318,
+      "sha256": "cb5945108c2185093221a886b99654659bf718e01b0f618cdd4ca8bd487085e6",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/props/lantern.png",
-      "bytes": 32590,
-      "sha256": "279b8961f762369b44ffdf74ec3a419a8d8d5593718325fa1536d7a66795d6c9",
-      "width": 154,
-      "height": 163
+      "bytes": 30128,
+      "sha256": "6031f720a6587b75ce96e9a6aa7715a4230d65f793b0dd2930e82201d83eac7e",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/props/mug.png",
-      "bytes": 28122,
-      "sha256": "189862fffa358ade4d1d2b3912319ab853400138326d06014baff2038bf87475",
-      "width": 117,
-      "height": 154
+      "bytes": 21499,
+      "sha256": "fdf58d61fdc819bb84893810332bedbdd5b815c42e3dd62ea20be81a1ee6d719",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "02-afugo/props/notebook.png",
-      "bytes": 27123,
-      "sha256": "5407d6d226a83080e69e3346015b0cbba392c5e90fca0ad942ca37ea093a4c4a",
-      "width": 119,
-      "height": 154
+      "bytes": 28432,
+      "sha256": "6bcbb8bc32cdbd97a3e08a2db729e0e4465ae24a1dac6f976dd4dc83382b03e8",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "02-afugo/portraits/01_normal.png",
+      "bytes": 254578,
+      "sha256": "28a041200e18bd015dd56bccbc991eb54dea6c3935a8cfd9d70010bc9c1a9adf",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "02-afugo/portraits/02_smile.png",
+      "bytes": 247239,
+      "sha256": "850b072f6c4b880d8bc9579e4034062eb6193ee2cf67a9362ff06a9f29aa80ac",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "02-afugo/portraits/03_wink.png",
+      "bytes": 247638,
+      "sha256": "df29036bd663f8065fa36845c55bf12c4925c735e846750dca9e393e6963235c",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "02-afugo/portraits/04_surprised.png",
+      "bytes": 245814,
+      "sha256": "d7340dc038b638eaad9712343a31ac2044a15c0197a219e2df1731258db2dab2",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "02-afugo/portraits/05_thinking.png",
+      "bytes": 262689,
+      "sha256": "173915c34906dad107cbf8e48f2a5ee6a9454a4169dcccad81e2a2ef72c38948",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "02-afugo/portraits/06_pout.png",
+      "bytes": 251085,
+      "sha256": "2dc04f02e5d358e039c5082b1586d2a90f0306911a52994bb65cbd465ff2b8ac",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "02-afugo/portraits/07_embarrassed.png",
+      "bytes": 252991,
+      "sha256": "36abdd9744fb2ad59fa979641ccca7199e2a4facde7b783208996b453b087813",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "02-afugo/portraits/08_laugh.png",
+      "bytes": 254388,
+      "sha256": "c475423498d35934f86b276e89f660e416e3d7b0ab50bcdbc9e73ce67c06544a",
+      "width": 512,
+      "height": 512
     }
   ]
 }

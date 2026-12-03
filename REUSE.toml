@@ -3,7 +3,7 @@ version = 1
 
 # The art: the sheets of DraVee's agents, from Kedr's drawings, in the layout of lmy414's ai-chan-sheets.
 [[annotations]]
-path = ["sheets/**", "docs/previews/**"]
+path = ["sheets/**", "sources/**", "docs/previews/**"]
 SPDX-FileCopyrightText = [
     "Kedr (Kedr_bit on X): the characters' designs",
     "lmy414 (github.com/lmy414/ai-chan-sheets): the sheet layout",

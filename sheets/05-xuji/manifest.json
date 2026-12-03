@@ -10,157 +10,213 @@
     },
     {
       "path": "05-xuji/turnarounds/back.png",
-      "bytes": 272375,
-      "sha256": "36a5cfe5466da57faddab72d936c9e57fc058b8f869ec6f70eecf7a2ca094ff1",
-      "width": 245,
-      "height": 759
+      "bytes": 245446,
+      "sha256": "3e0c44dc1e3d5f61d05a7f3fb11eaf126fa98e5d663fc052b1bfcc3479e4be0b",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "05-xuji/turnarounds/front.png",
-      "bytes": 319158,
-      "sha256": "c5584a0f3a72c6e6159d9ce0843693b6c873a5674ca48a6395581b5dff1af116",
-      "width": 245,
-      "height": 759
+      "bytes": 304760,
+      "sha256": "6031f29b34f009cac1f57611ea344390d736b8a2975ba7fc811e86e69762447c",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "05-xuji/turnarounds/side.png",
-      "bytes": 280177,
-      "sha256": "0c2e803ab5a7f51ea27c6e95f3fd44d08867a7a4f084fb2553f12ab968e9f3f3",
-      "width": 245,
-      "height": 759
+      "bytes": 238470,
+      "sha256": "d0aec77ce837bbff5661f819a789d0e53541b533948b6b8ecbf306e07a5af95e",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "05-xuji/expressions/annoyed.png",
-      "bytes": 59397,
-      "sha256": "9fe22db536c43b009fc6ce9cefe4473f29839578a51714d8c88a95a2d1ca96ba",
-      "width": 175,
-      "height": 182
+      "bytes": 67433,
+      "sha256": "d2caaa2b524cd9241562d51acc5b166e0a2e604f26f2ae3f9b86e2b946064740",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/expressions/laugh.png",
-      "bytes": 58501,
-      "sha256": "cbbbb4f631b8dbcd638955c6c57ab09f1777eaeb4d5d7e130aa62008a48ba256",
-      "width": 176,
-      "height": 181
+      "bytes": 70042,
+      "sha256": "50d6847ad357bc41d789b8f82c99bc525da1fc48c71a8f2527a83ab14b8a394a",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/expressions/neutral.png",
-      "bytes": 64035,
-      "sha256": "260aad69f4871245b9026a1ed3fe6288077823cfb7f4ff23c0dfbe03f7461d32",
-      "width": 176,
-      "height": 181
+      "bytes": 67703,
+      "sha256": "76566953eb76a9de80102f215d32a76f2e13aaf3ca3dfbfbf3e59a38cedbb12f",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/expressions/smile.png",
-      "bytes": 60953,
-      "sha256": "6ffe03aa19edd441673fbd2926be87d17265aeff8e5335e97c09e5f178a22f8b",
-      "width": 175,
-      "height": 181
+      "bytes": 66389,
+      "sha256": "a36da74b76ea108e6a495f10f861f658130aeb0a0d602431ef8e765f78cebbeb",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/expressions/surprised.png",
-      "bytes": 63488,
-      "sha256": "d5231efcd4d16840ad5f5ee5ebc61c915ddd5a52d37de9294d855ac9b4634021",
-      "width": 176,
-      "height": 182
+      "bytes": 68233,
+      "sha256": "540fa0e677aa1651e1b6dd6ba471650f93f13467d201070d162648cf58daba4d",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/expressions/teasing.png",
-      "bytes": 60397,
-      "sha256": "bcab322ae7d763c98608e33f7363e34ac7c5d2d3034498ffd5a783ef6d97f24e",
-      "width": 176,
-      "height": 182
+      "bytes": 70219,
+      "sha256": "72cb67a227e039de3ac6aa5fbf34b37514a72227f8f73be2459c878144d4da2b",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/expressions/thinking.png",
-      "bytes": 63121,
-      "sha256": "310e30146d16116fab3f2d752323e7ea64e89bb44c84c29ea4e88edd29223ece",
-      "width": 175,
-      "height": 182
+      "bytes": 67404,
+      "sha256": "6436660a9a63d740d583f517c82e5135e7debf930f01d0a7c6f7a13c42088cb6",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/expressions/wink.png",
-      "bytes": 57502,
-      "sha256": "54f7cf8b2e721e7abb8978f008d5472044bfa5f4dce1f595eb96f95ed1f3a1df",
-      "width": 175,
-      "height": 181
+      "bytes": 66318,
+      "sha256": "15f04a676306624ebd9da04e42bd3f1b25aa723b9b5426f7bd2befefebbb3535",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/garments/dress_corset.png",
-      "bytes": 42236,
-      "sha256": "f1147c2ccd3c324f5668539a1dc41851b6be0b706299638a1950a6c3016d6e6b",
-      "width": 152,
-      "height": 161
+      "bytes": 37741,
+      "sha256": "3768ead260498cab0b0417622aeabe6f5bcb3fb370fe0dfda6221dd546e8896f",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/garments/skirt_overlay.png",
-      "bytes": 44913,
-      "sha256": "dd68aa2466c48f8f52cb6b5e723214f9775776439c60f318c80b6c10b76a2713",
-      "width": 164,
-      "height": 161
+      "bytes": 38864,
+      "sha256": "ad5549625ddbba4446fc66a02b2dfac770f223f560933584d0915509097a33bb",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/garments/sleeves_detachable.png",
-      "bytes": 39447,
-      "sha256": "921591c180456e1d2d44259cad7e2f96c7070662e1d48f25a27de3af994daf40",
-      "width": 152,
-      "height": 163
+      "bytes": 35210,
+      "sha256": "6a86211cbfbc59d1c3d489c56a04fb85edb870566ef917bff6c94a4046c0ee14",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/garments/stockings_garter.png",
-      "bytes": 35622,
-      "sha256": "a744ed3a9a21276e33358e356949ba2c0afdd1839b160b7fb3b94a9ddd88bbc0",
-      "width": 164,
-      "height": 163
+      "bytes": 26099,
+      "sha256": "8dc9bdba2b6e5e2a9eae9b7c3591d82287ec79031b94d03f05320b8f55345ae0",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/props/bat_wings_decor.png",
-      "bytes": 21564,
-      "sha256": "9e832d60beafc5cae2f4f770c15ff1b304ad80f2f76191887e80edbd6fcd9da2",
-      "width": 117,
-      "height": 154
+      "bytes": 15230,
+      "sha256": "acc58a9d2b819e0e26aebb4ffba27098c64d0671861cbd52ee003345381ba08a",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/props/battleaxe.png",
-      "bytes": 30550,
-      "sha256": "f584a7bd0e41225de3bb42585e8db73ee3716a57ebbf5209931e4ded98df53b2",
-      "width": 121,
-      "height": 154
+      "bytes": 38187,
+      "sha256": "8e33440d9dfd5b6d05be8460a7338a8e1478e379c0019efe0fa1353bd2673ac1",
+      "width": 256,
+      "height": 338
     },
     {
       "path": "05-xuji/props/choker.png",
-      "bytes": 20791,
-      "sha256": "1b557ddb862d9a3adac296fcb8012cf026b41bc63825cf4d55bbaf9c6c2c003e",
-      "width": 119,
-      "height": 154
+      "bytes": 17694,
+      "sha256": "99b8e46d4da12f1bce3b83feb35353c5f7c9d5587a88a79c92695b2eff215f89",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/props/fangs_vampire.png",
-      "bytes": 29010,
-      "sha256": "751363029195e906e4d30335e6c8a5520a4b581f3715e79a3989e4406ddae762",
-      "width": 154,
-      "height": 163
+      "bytes": 17941,
+      "sha256": "04abf9f6bf8f05fae713f81e90ec3bd1cc763fed000812f26ab4da2768e116d8",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/props/hair_ribbons.png",
-      "bytes": 24923,
-      "sha256": "921413991e68a5a789797ad4fd46f0a1e4effb3534d52eb1fa74e707cf97f975",
-      "width": 120,
-      "height": 154
+      "bytes": 20792,
+      "sha256": "748d7fec207ec87ed7900b20d5640b623000f052cf3554c53399b75afe961320",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/props/ring.png",
-      "bytes": 30546,
-      "sha256": "d2c3550373bd6d26ce32de3066c3711109ddf4294885c30cfa09ddb757a91a0f",
-      "width": 154,
-      "height": 163
+      "bytes": 22330,
+      "sha256": "f15620f7e35a8467a498b9412aa18b5a4f16caa17fec8dcf629fdb3b860357db",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "05-xuji/props/tome_logs.png",
-      "bytes": 45537,
-      "sha256": "9b851e2597825a4b1ca022ebf51266a1490a4f3c076b3e388f7af6884d1c844f",
-      "width": 161,
-      "height": 163
+      "bytes": 39251,
+      "sha256": "21bb1632413126c501e45c7e2bb85695c978787d90940bd16ff4575e2ee648d1",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "05-xuji/portraits/01_normal.png",
+      "bytes": 300482,
+      "sha256": "882c2d6432590de59f0d73c310b4afd98032668bf8bd65aeddea1e3916a16b1b",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "05-xuji/portraits/02_smile.png",
+      "bytes": 293304,
+      "sha256": "20dae4d9b9cdae514e2664aedf2831fc4e0d888121433b877a01feb8a985d980",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "05-xuji/portraits/03_wink.png",
+      "bytes": 297090,
+      "sha256": "64ff2dc28b9b8d5b3ea14c41812e6476ca230c4235c96c1816d5c922c1d6e4f6",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "05-xuji/portraits/04_laugh.png",
+      "bytes": 309123,
+      "sha256": "1dbc420c696491354aaae72a73089f5e876aa650664a703826bd68409eba5a95",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "05-xuji/portraits/05_surprised.png",
+      "bytes": 302471,
+      "sha256": "b853ebd073f34a29be5e70ba5a5aa384f7e5be4f1bb20a9f9d9f1b58a53f2563",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "05-xuji/portraits/06_thinking.png",
+      "bytes": 291394,
+      "sha256": "ff780340f6d5b67c677869e31b7991a3806f07648ace776b131ddcad13979983",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "05-xuji/portraits/07_annoyed.png",
+      "bytes": 293716,
+      "sha256": "3638b9c3155569fddc3258f20ce4f898293a8fcd1cc66030f40b639427db849d",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "05-xuji/portraits/08_teasing.png",
+      "bytes": 307920,
+      "sha256": "f8099b6c910ffa0fba22efdaf1a7a883f1f9c91af6e54a1aca32031e1606a313",
+      "width": 512,
+      "height": 512
     }
   ]
 }

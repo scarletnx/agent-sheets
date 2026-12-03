@@ -10,157 +10,213 @@
     },
     {
       "path": "01-aogo/turnarounds/back.png",
-      "bytes": 219453,
-      "sha256": "0aa18f6832792ed4c551c7a52b01a37c4945d5f1c371b269146bd2b78ba4ad9e",
-      "width": 245,
-      "height": 759
+      "bytes": 201700,
+      "sha256": "ed18e5d04d451482af8c8c91fedb389126b8e314cff6e5f47d5c12033817dffb",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "01-aogo/turnarounds/front.png",
-      "bytes": 289244,
-      "sha256": "e4897222f4a7d62c7221583b550c533b8f20b170c40a7a1bfb9a9f3439a723ac",
-      "width": 245,
-      "height": 759
+      "bytes": 288075,
+      "sha256": "adad292ac6b6566bf7edef7190f53a9eda463616b48253b0670307c96d4e69c0",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "01-aogo/turnarounds/side.png",
-      "bytes": 226779,
-      "sha256": "afce940817885c5013d9fece497120dadcc786e1bb2d4c5a32cbbd241bb9932a",
-      "width": 245,
-      "height": 759
+      "bytes": 207820,
+      "sha256": "e8bd17d6b2a076d24617743d425cfe3bf2be501efaf3a6a8808b34dd1ef8ec38",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "01-aogo/expressions/confident.png",
-      "bytes": 58883,
-      "sha256": "86434a2894c5df9407d9e061df1ef8473f4b62197779541e8901097439f385d7",
-      "width": 175,
-      "height": 182
+      "bytes": 66126,
+      "sha256": "0324073fc3f6deb83a62fb9f7cec2746200b80518c5f990083120afa5d03f26d",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/expressions/embarrassed.png",
-      "bytes": 58125,
-      "sha256": "d8908e530a3328d7fe93a0ea823e967b1699136d82ce42a2bd6964cfa6d67bac",
-      "width": 175,
-      "height": 182
+      "bytes": 67071,
+      "sha256": "d56244e9b84b040e6050809829eaf4b54d6abb6c7067c3bc611e0bcbfd98a4b3",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/expressions/laugh.png",
-      "bytes": 59122,
-      "sha256": "cd20c55324bb89a711d91ddb230f4a4d3106241b3ecad55a3f541ca2ad75bc8c",
-      "width": 176,
-      "height": 182
+      "bytes": 67000,
+      "sha256": "01fec68971feb95127afeba7631ba89faf7fb7f82099c979e39388dd8f2b10da",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/expressions/normal.png",
-      "bytes": 62837,
-      "sha256": "df5d0426d40ed6896a96d6fc0b9e0e9bd42a20e09c6c069ebf07b946e176fe4e",
-      "width": 176,
-      "height": 181
+      "bytes": 61843,
+      "sha256": "3660f3790ba87263e6077a5d96878ce666881309e6a64fc747a71004c5b33bb7",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/expressions/reading.png",
-      "bytes": 62302,
-      "sha256": "eaff617d4cf036de3691368ae0b63f32e0325ca2ec67a97599f1f67b1a0f2938",
-      "width": 176,
-      "height": 182
+      "bytes": 65428,
+      "sha256": "3f7a3d05e422039c04610ba77e04997712a9e51ec6b36afb0ad47751abc5bebc",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/expressions/smile.png",
-      "bytes": 55630,
-      "sha256": "ed13730fb4b6a5e66bbad1d2ec1fcab22b15fadf79397edcac1fb203a61a1371",
-      "width": 175,
-      "height": 181
+      "bytes": 62397,
+      "sha256": "77ef005ccf9801bc54f849fc545dc5d766a3e194477da87be0a2bd8358223b10",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/expressions/surprised.png",
-      "bytes": 55592,
-      "sha256": "21233a46d5a6a4500347e69ab839084fdb5642ce04d05660156cfdb4a8e51a0e",
-      "width": 176,
-      "height": 181
+      "bytes": 63731,
+      "sha256": "1239f55d014904bb5070accc0e8ab42d4a0850c6125d64ab1db5026b6f093a2b",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/expressions/thinking.png",
-      "bytes": 54788,
-      "sha256": "f5d373ebb2d83083be7c5a3e276e6ce4ef3636aa2468b57bb6d6689bd13418a0",
-      "width": 175,
-      "height": 181
+      "bytes": 63580,
+      "sha256": "a169b9b331c663b8038567831ee6e805595e7f3dceb9ba7e902c8f4ed54a3867",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/garments/blouse.png",
-      "bytes": 36280,
-      "sha256": "b4e3dd1407ac6982b135fe2d48d35bb453159547a802e686255207cb0e34abe9",
-      "width": 152,
-      "height": 161
+      "bytes": 32876,
+      "sha256": "25c833409611e92e5dcc7d4e62b97d46d1504225fa04c02178ffeae8295d2d86",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/garments/capelet.png",
-      "bytes": 39932,
-      "sha256": "a048ac500f04c8c0151ac1181c2f71ad853133f1c4de38f9248be83f82b8d1b2",
-      "width": 164,
-      "height": 163
+      "bytes": 37178,
+      "sha256": "c3668aac572e415948ed5c17aadac026c0072682db73e92a2899d1ada4dff5d1",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/garments/corset.png",
-      "bytes": 33025,
-      "sha256": "861a0753819d9e302317ead06d85699e779794767ee9c894612c9f437916f262",
-      "width": 164,
-      "height": 161
+      "bytes": 28016,
+      "sha256": "30478f142d7c7b77347a7ec151713cd8bef423d2e307df44ca7df6018795be96",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/garments/dress_skirt.png",
-      "bytes": 39092,
-      "sha256": "6461acaa3ca951406e831c42b19d478a4ce16e59d296f9620d486e09015a9336",
-      "width": 152,
-      "height": 163
+      "bytes": 34596,
+      "sha256": "37015fca9b9ae826b45433096e9f4dd5e1522c3e16f6d345624882fef67f865f",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/props/bag.png",
-      "bytes": 31334,
-      "sha256": "8c7674374b431f13a4728506f33d2d581676ac24cb107656e5f038615546b62c",
-      "width": 161,
-      "height": 163
+      "bytes": 29212,
+      "sha256": "0e7d57cb21422e8e3305f2664a322ff585566d17285a20c0a2ab3eee642df542",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/props/bookmark.png",
-      "bytes": 24192,
-      "sha256": "a840f3929ac3ac1e5b350d157d59b483608491116f6d84cc384cd54a3693c28c",
-      "width": 117,
-      "height": 154
+      "bytes": 18726,
+      "sha256": "7206bcd37af873889efde759fd8fd8b62b7682c2c5aad365b2bf4bdbc8a3399c",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/props/glasses.png",
-      "bytes": 18084,
-      "sha256": "0caf0fcea028ce264e2b595179235fd1bd70bef8bf2170ef45559dd39a029908",
-      "width": 121,
-      "height": 154
+      "bytes": 13394,
+      "sha256": "26636b8d232f2da18a776a7b5ad5dd4a7a8dc07623963cead3d4e167f2341d09",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/props/notebook.png",
-      "bytes": 25911,
-      "sha256": "19c541c0b2227580a13b558e4c75995b49c5531c105e0eaf4d6d81dcaa1bf90f",
-      "width": 119,
-      "height": 154
+      "bytes": 21983,
+      "sha256": "076006beffbd1698ff956a361aa3006b65144926c1cca87f9908c6cbe2cfcc89",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/props/pen.png",
-      "bytes": 17961,
-      "sha256": "438630abc65ca71baa581044151810214809291d0cf78b9a9ddd1bc37abadf61",
-      "width": 120,
-      "height": 154
+      "bytes": 13003,
+      "sha256": "399bd06ef297f4ccb45d52b8ac8dc93b833a9b6d930a8967cb86a17ec7510b3e",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/props/pocket_watch.png",
-      "bytes": 39172,
-      "sha256": "4397b83ec9b1f0ac97c9827b3f9c2a39081f17d587d475dd2c5b19a2bf716c3f",
-      "width": 154,
-      "height": 163
+      "bytes": 32774,
+      "sha256": "b7d0c87355e1468678573c4daf2f1245a6bc5699321f3cc8a9ea1260e8ee1050",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "01-aogo/props/teacup.png",
-      "bytes": 30759,
-      "sha256": "3e4e07292b4f6423e3a1dca743bc4fd7e710a1f027cd257373d906b81222441d",
-      "width": 154,
-      "height": 163
+      "bytes": 29317,
+      "sha256": "bff7206de5c34962127b0fb5ce0e3eeb0272766eb664f4374d1c9141b880e9f5",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "01-aogo/portraits/01_normal.png",
+      "bytes": 362364,
+      "sha256": "b9052c348a923309a881169e49e73fa22a6b800f774a5dbe67e6624f32d280d3",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "01-aogo/portraits/02_smile.png",
+      "bytes": 373491,
+      "sha256": "c807043f70fea64e6bf8fc37cb6bb2b380a590a3efa890a6202ebc2217e0a273",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "01-aogo/portraits/03_wink.png",
+      "bytes": 399308,
+      "sha256": "9820833108c15ce48f0e8dae3132163c1e93b172eab830713d9d44d09a8b1aad",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "01-aogo/portraits/04_surprised.png",
+      "bytes": 374227,
+      "sha256": "bed870729ba52c35a9b54c83f194263a722107519a0398be6025bc0c7994227a",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "01-aogo/portraits/05_thinking.png",
+      "bytes": 362690,
+      "sha256": "ed9d10dc519636288293b71e2196e0151270b3b5d4f4699f03801819a9157241",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "01-aogo/portraits/06_pout.png",
+      "bytes": 360249,
+      "sha256": "74e00421d87c2c3928a84afe945b257bfbb20d6fb15d0b3ff3d5a9cb8846325a",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "01-aogo/portraits/07_embarrassed.png",
+      "bytes": 379450,
+      "sha256": "c188abffad85c882aec496c32aeca8a95e4b0af9dd18c554832bba5c95288205",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "01-aogo/portraits/08_laugh.png",
+      "bytes": 379844,
+      "sha256": "131583be7186716898d67369c657677a8c990472e6835daf0a037c5a99c6275b",
+      "width": 512,
+      "height": 512
     }
   ]
 }

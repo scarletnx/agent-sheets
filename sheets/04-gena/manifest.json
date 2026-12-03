@@ -3,164 +3,220 @@
   "files": [
     {
       "path": "04-gena/board.png",
-      "bytes": 2481995,
-      "sha256": "6082a017b00b476c42b5ea711bbf49a99db94e9fd8c4d807b13443c0e9f980fb",
+      "bytes": 2181947,
+      "sha256": "152000df17c30310ec2f627d7f02350098738ebb872733b80eee52ff2fad9484",
       "width": 1672,
       "height": 941
     },
     {
       "path": "04-gena/turnarounds/back.png",
-      "bytes": 277318,
-      "sha256": "cce8951b01a2a6d13967ffe55cf7020aa9e5fe5aab53c3c393067941d9506c8d",
-      "width": 245,
-      "height": 759
+      "bytes": 217233,
+      "sha256": "5d79b7e3aa370d2fe5c2e1849468fe8db67649064507841f555fa4e84f4e7cc0",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "04-gena/turnarounds/front.png",
-      "bytes": 325850,
-      "sha256": "330f7c1fff7a61e7f9072bcfdef0d257139b01f1ca0fd163e60a88ac50a3d25e",
-      "width": 245,
-      "height": 759
+      "bytes": 264448,
+      "sha256": "03cc079f3d0dc0760a40268ef35c0bf4874b9d2ce2e6b5e3f5eaf9f8656bf980",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "04-gena/turnarounds/side.png",
-      "bytes": 286015,
-      "sha256": "4714f02f819700d6db357ae53b5d4dbeadbf845b83663b34850687476a3c0c15",
-      "width": 245,
-      "height": 759
+      "bytes": 201860,
+      "sha256": "e00607989efc140996858da701c312791cb6ec93770a9379ee54df50c3a62239",
+      "width": 264,
+      "height": 792
     },
     {
       "path": "04-gena/expressions/laugh.png",
-      "bytes": 62266,
-      "sha256": "c773c6d9e09878e45b1ae7b1683d54d4f7a182968cb2633ed74a42b0b11e72d0",
-      "width": 176,
-      "height": 181
+      "bytes": 68930,
+      "sha256": "0bbdf07ced66429bad3777656fa39c1935daf7b0d22388f5512245a73695de46",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/expressions/neutral.png",
-      "bytes": 67079,
-      "sha256": "6baed0348bd07a0cc1d58456ca0d761e0e85b68632aba14f84338b94972f3d9e",
-      "width": 176,
-      "height": 181
+      "bytes": 65939,
+      "sha256": "fc6ea404ca219714cd9fa1138bb021eddcd0624601e93a5050abf94360ba115c",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/expressions/pout.png",
-      "bytes": 61320,
-      "sha256": "8101449845656d0e0ad610217451697c625486bd57698420760c3e7707a92b48",
-      "width": 175,
-      "height": 182
+      "bytes": 67245,
+      "sha256": "7590037c6cec94acd41e74ca97675b7969367bb229d94da092100139ac0e6a4e",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/expressions/sleepy.png",
-      "bytes": 62833,
-      "sha256": "193c54497f9fe17672ffec064390a000a35b72ed24c7c356f335fa79907d655c",
-      "width": 176,
-      "height": 182
+      "bytes": 69374,
+      "sha256": "f8ef73fc6fd3012cc0936fa42f9760a1c40bda0b6555f663199f6d58ddb6f5dd",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/expressions/smile.png",
-      "bytes": 61679,
-      "sha256": "cffa90642c67c59de039c5157531e221217319c7df2a86f03b1cae750d43a84d",
-      "width": 175,
-      "height": 181
+      "bytes": 65946,
+      "sha256": "71bebdda52f2922b92c8affcb14985988714e27bd9465ea644f4103550c5752d",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/expressions/surprised.png",
-      "bytes": 66497,
-      "sha256": "a82571761659ee6bd8b13fa6f6df344605166d836625fd96078bd02c484d226e",
-      "width": 176,
-      "height": 182
+      "bytes": 68873,
+      "sha256": "e8d39b5a5867cab83e5c424f34e5d2c76028ce24c2325d999e74c2f98e77f8d0",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/expressions/thinking.png",
-      "bytes": 62108,
-      "sha256": "931a8fd6332ea2ccaa09b9fc603b4c7b5c41f008aa1df9c74c1e8af4b84bccc2",
-      "width": 175,
-      "height": 182
+      "bytes": 66950,
+      "sha256": "154c022c372544034dcbec0d53c11d7e53612c84437d6809fe54745d910906c3",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/expressions/wink.png",
-      "bytes": 60073,
-      "sha256": "517c86e414f518149805101f9e227f01a764591e6255fe6f0b307082a718e45f",
-      "width": 175,
-      "height": 181
+      "bytes": 64596,
+      "sha256": "c31e2ac628c7d70c45072de51d643fedd5bd7226178db27d17daca9e4116b18f",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/garments/jacket.png",
-      "bytes": 37993,
-      "sha256": "930c1b1c12cd895ce17b34cecab812aac616e27de09f596175685de8d13e7a16",
-      "width": 164,
-      "height": 161
+      "bytes": 39443,
+      "sha256": "cd2085242884d0a5c7ac3882b569846d95d30cd57e5dbf6d1a55aab53e16aefb",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/garments/shorts.png",
-      "bytes": 45006,
-      "sha256": "1ffa8b2efe366159043b8762cb2fcb066cbf77d1b64a8d060b715d2a6f19626a",
-      "width": 152,
-      "height": 163
+      "bytes": 36373,
+      "sha256": "0ee9241837b15c2bcf04a49f09c38a46c79d4cc85a00360206d183fe07055d92",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/garments/socks.png",
-      "bytes": 44022,
-      "sha256": "e8212af209a70caabb42813f7fc5388646c196df2c3b502911b8cad61048e4f6",
-      "width": 164,
-      "height": 163
+      "bytes": 23497,
+      "sha256": "85236164cf472038f3abba36c6156d87e1235506fd280cdb0898813b58eaee57",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/garments/top.png",
-      "bytes": 43071,
-      "sha256": "47e81be298d38b6d61a2d9e22d40c040680abc6dd1f23657af17bf3ffa6b0aa8",
-      "width": 152,
-      "height": 161
+      "bytes": 28679,
+      "sha256": "ffefa46d38270dc37c1dd9b6c0d6cd51b472d37328e3593e740af366ee10ecf3",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/props/cat_ears.png",
-      "bytes": 31531,
-      "sha256": "88c225aebebffb0866bddd1918b700c27d9a613391506650ef7e255a0ab9fb36",
-      "width": 119,
-      "height": 154
+      "bytes": 16292,
+      "sha256": "cea80617db072e43dc7716a23cf8f1a0479090f99d023d140e19dfeeda17d9bd",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/props/choker.png",
-      "bytes": 24146,
-      "sha256": "0aaa3687e38c40b9806c1490df4f0abb5af8df7d3d0e9c22bb2e07d4ea046fdd",
-      "width": 117,
-      "height": 154
+      "bytes": 14932,
+      "sha256": "fdfad15869534f98cfec9fbf5b209edb5cfadc537b206a4299e9d8049c7f3244",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/props/gemini_cube.png",
-      "bytes": 30531,
-      "sha256": "e4bd162c3e01f0bb69374cfb2fe31de2806068240e14a097f42be8ba3ae9cd9b",
-      "width": 161,
-      "height": 163
+      "bytes": 21370,
+      "sha256": "80e5a2ab754c00e5bebb4533b4d5cabdc280b718ceb3767f8c37a4091ca4929e",
+      "width": 256,
+      "height": 256
     },
     {
-      "path": "04-gena/props/hairpin_star.png",
-      "bytes": 26455,
-      "sha256": "98fefa424809974db5131d953f4c0c786fd324c544f626012014b3823bc009f1",
-      "width": 120,
-      "height": 154
+      "path": "04-gena/props/hairpin_4_point_star.png",
+      "bytes": 11794,
+      "sha256": "754370d0896b5d4904e72c48dc001e4dc0f1e6a5105242910a0e023815b38d4c",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/props/id_card.png",
-      "bytes": 32410,
-      "sha256": "bbfa2567e9ec94bae3d5d98f749b0792ef0977d007dbce92950508501f045c56",
-      "width": 154,
-      "height": 163
+      "bytes": 26710,
+      "sha256": "ace1902f16cb0fafe12fc008ad575d1befeaaa44c134c577aaeefb3ff13d58a6",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/props/utility_pouch.png",
-      "bytes": 36106,
-      "sha256": "434c7f814d9c30f9430a0120fdf5d7c13bb9a641b95c0f239677a9caaa2869ee",
-      "width": 154,
-      "height": 163
+      "bytes": 26070,
+      "sha256": "067951ce99fde564da70c7506fc86f8e431d0681ff8a43ce0bdd6d7fe5de51f6",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "04-gena/props/visor_on_off.png",
-      "bytes": 19683,
-      "sha256": "e2ef6b72ba8873d5670095db44b10e2fb15b1c3593e38877573c724ff5520f5b",
-      "width": 121,
-      "height": 154
+      "bytes": 23345,
+      "sha256": "ca3631fb873fbd07e209af77c68e306fdc4aede066e0b91674c043e0cedc8806",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "04-gena/portraits/01_normal.png",
+      "bytes": 262035,
+      "sha256": "b0c98ee632615fa5f99b8f2b45f7b3b4c14c8d1b83663ecc1c885c408c597612",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "04-gena/portraits/02_smile.png",
+      "bytes": 264469,
+      "sha256": "e36939819407358efc6327e905c684afa32e7ccf5ef58897aca65f8febb0b098",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "04-gena/portraits/03_wink.png",
+      "bytes": 262279,
+      "sha256": "2abaad4a72ecfe52d9662d8575c6ea4c0d5259d8446bffe791f32d437e93071e",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "04-gena/portraits/04_laugh.png",
+      "bytes": 265237,
+      "sha256": "3a5260c998cbd0d2b09209d692327dc25024097a5cf14dad356b24dd29541c90",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "04-gena/portraits/05_surprised.png",
+      "bytes": 263192,
+      "sha256": "6bc70c9ea4f580cc9410ded2373f35fcb263cb2ea634a411291dc9ea4214bb32",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "04-gena/portraits/06_thinking.png",
+      "bytes": 265385,
+      "sha256": "ae6005dfefa15fe465d0b3cda18e565bd02bea45c1f58d0e882a4e6996fb27e5",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "04-gena/portraits/07_pout.png",
+      "bytes": 268687,
+      "sha256": "f803e9af7c8ed21a99b32f6ac142e0465f67cee461f442abbcab4993ebd183a9",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "04-gena/portraits/08_sleepy.png",
+      "bytes": 260528,
+      "sha256": "45380f83fa37be244ee9c6ec3b624b033da34f2588ad98d7c3352294b98c7f87",
+      "width": 512,
+      "height": 512
     }
   ]
 }

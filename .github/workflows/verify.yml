@@ -5,5 +5,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Every image as its manifest says, and damage caught
+      - name: Every image as its manifest says, and damage caught (standard library only)
         run: sh tests/test_sheets.sh
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Pillow, which cut.py and sharpness.py read images with
+        run: python3 -m pip install pillow
+      - name: cut.py remakes the category images byte for byte, apart and at 1:1, and refuses what it must
+        run: sh tests/test_cut.sh

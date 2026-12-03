@@ -3,7 +3,8 @@
 """Write or check each sheet's manifest.json: every PNG of the sheet with its size, SHA-256 and pixel dimensions.
 
     python3 scripts/sheets.py manifest   # (re)write sheets/*/manifest.json from the files
-    python3 scripts/sheets.py verify     # check the files against the manifests; exit 1 naming each difference
+    python3 scripts/sheets.py verify     # check the files against the manifests and the counts per category; exit 1
+                                         # naming each difference
 
 Standard library only, so a bare runner can check the repo.
 """
@@ -16,8 +17,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEETS = ROOT / "sheets"
-# The layout of AI-chan Character Design Sheets: 3 turnarounds, 8 expressions, 4 garments, 7 props.
-COUNTS = {"turnarounds": 3, "expressions": 8, "garments": 4, "props": 7}
+# The layout of AI-chan Character Design Sheets: 3 turnarounds, 8 expressions, 4 garments, 7 props, cut from the
+# board; then the 8 portraits, drawn apart from it.
+COUNTS = {"turnarounds": 3, "expressions": 8, "garments": 4, "props": 7, "portraits": 8}
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 
 

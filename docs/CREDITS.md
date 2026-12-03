@@ -22,15 +22,34 @@ The sheets follow lmy414's [AI-chan Character Design Sheets](https://github.com/
 its own image, and a manifest checked by a script. That repository completes AI-chan illustrations by ZipZipPipe
 (胖次狐, [bilibili](https://space.bilibili.com/4168597)) and others; none of their characters is in this one.
 
-The five boards were generated in that unified layout and cut into the category images, as the pack's README says;
-DraVee provided the pack on 2026-12-02. The side and back views, expressions, garments and props are inferred from
-each character's design, and are not the original artist's work.
+The five boards were generated in that unified layout; DraVee provided them on 2026-12-02. The category images
+(turnarounds, expressions, garments, props) are cut from each board by `scripts/cut.py`: one per panel, its art at
+1:1 without the frame or label, on a white canvas of the size DraVee's corrected pack set (264x792 for a turnaround,
+256x256 for the rest). The side and back views, expressions, garments and props are inferred from each character's
+design, and are not the original artist's work.
+
+## The portraits
+
+The portraits (`sheets/*/portraits/`, 8 per sheet) are half-body expression illustrations generated from the same
+designs, apart from the boards; DraVee provided them on 2026-12-02, and they are kept as he gave them. Like the
+boards, they are not the original artist's work.
+
+## Sources
+
+`sources/` holds what DraVee provided with the corrected pack on 2026-12-02, byte for byte: in `reference_sheets/`,
+the three sisters' sheet as he uploaded it (`sisters_Aogo_Afugo_Asugo_original.webp`) and as PNG
+(`sisters_Aogo_Afugo_Asugo.png`), named `anthropic_Aogo_Afugo_Asugo_original.webp` and `anthropic_Aogo_Afugo_Asugo.png`
+in the pack, and Gena and Xuji's joint sheet (`Gena_Xuji.png`); in `family_sections/`, each sister's strip of the
+sisters' sheet (`original_family_sheet_section.png` in the pack's Aogo, Afugo and Asugo folders). The pack credits
+the same three as these sheets: the layout of [AI-chan Character Design
+Sheets](https://github.com/lmy414/ai-chan-sheets) (ZipZipPipe and lmy414; CC BY-NC-SA 4.0), Kedr's designs
+([Kedr_bit on X](https://x.com/Kedr_bit)), and [wimsy-dist](https://github.com/scarletnx/wimsy-dist).
 
 ## Licences
 
 | What | Licence |
 | --- | --- |
-| The art: `sheets/**/*.png`, `docs/previews/*`, the manifests, this file and the README | [CC-BY-NC-SA-4.0](../LICENSES/CC-BY-NC-SA-4.0.txt): non-commercial, credit, share alike |
+| The art: `sheets/**/*.png`, `sources/**`, `docs/previews/*`, the manifests, this file and the README | [CC-BY-NC-SA-4.0](../LICENSES/CC-BY-NC-SA-4.0.txt): non-commercial, credit, share alike |
 | The scripts and tests: `scripts/`, `tests/`, `.github/` | [GPL-3.0-or-later](../LICENSES/GPL-3.0-or-later.txt) |
 
 Whoever holds a right over a drawing these sheets come from and wants it changed or removed: open an issue, and it

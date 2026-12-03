@@ -20,6 +20,9 @@ check "a changed byte is named" "[ \"\$(cat '$work/rc')\" = 1 ] && grep -q '01-a
 copy; rm "$work/r/sheets/05-xuji/props/ring.png"; run
 check "a missing file is named, and the short category" "[ \"\$(cat '$work/rc')\" = 1 ] && grep -q '05-xuji/props/ring.png: in the manifest, missing on disk' '$work/out' && grep -q '05-xuji/props: 6 images, the layout has 7' '$work/out'"
 
+copy; rm "$work/r/sheets/04-gena/portraits/08_sleepy.png"; run
+check "a missing portrait is named, and the short category" "[ \"\$(cat '$work/rc')\" = 1 ] && grep -q '04-gena/portraits: 7 images, the layout has 8' '$work/out'"
+
 copy; cp "$work/r/sheets/02-afugo/props/mug.png" "$work/r/sheets/02-afugo/props/extra.png"; run
 check "a file the manifest does not list is named" "[ \"\$(cat '$work/rc')\" = 1 ] && grep -q '02-afugo/props/extra.png: on disk, not in the manifest' '$work/out'"
 
